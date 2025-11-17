@@ -42,6 +42,14 @@ public class PanelPOS extends JPanel {
         btnAgregarCarrito = new JButton("Agregar al Carrito");
         btnAgregarCarrito.setBackground(new Color(19, 127, 236));
         btnAgregarCarrito.setForeground(Color.WHITE);
+        btnAgregarCarrito.setFont(new Font("Arial", Font.BOLD, 12));
+        btnAgregarCarrito.setBorder(BorderFactory.createEmptyBorder(8, 15, 8, 15));
+        btnAgregarCarrito.setCursor(new Cursor(Cursor.HAND_CURSOR));
+        btnAgregarCarrito.setFocusPainted(false);
+        btnAgregarCarrito.setContentAreaFilled(true);
+        btnAgregarCarrito.setBorderPainted(false);
+        btnAgregarCarrito.setPreferredSize(new Dimension(150, 32));
+        btnAgregarCarrito.setOpaque(true);
         panel.add(btnAgregarCarrito);
 
         return panel;
@@ -129,8 +137,14 @@ public class PanelPOS extends JPanel {
         btnProcesarVenta = new JButton("PROCESAR VENTA");
         btnProcesarVenta.setBackground(new Color(34, 197, 94));
         btnProcesarVenta.setForeground(Color.WHITE);
-        btnProcesarVenta.setFont(new Font("Arial", Font.BOLD, 14));
+        btnProcesarVenta.setFont(new Font("Arial", Font.BOLD, 13));
+        btnProcesarVenta.setBorder(BorderFactory.createEmptyBorder(10, 20, 10, 20));
+        btnProcesarVenta.setCursor(new Cursor(Cursor.HAND_CURSOR));
+        btnProcesarVenta.setFocusPainted(false);
+        btnProcesarVenta.setContentAreaFilled(true);
+        btnProcesarVenta.setBorderPainted(false);
         btnProcesarVenta.setPreferredSize(new Dimension(200, 40));
+        btnProcesarVenta.setOpaque(true);
         panelBoton.add(Box.createHorizontalGlue());
         panelBoton.add(btnProcesarVenta);
         panelBoton.add(Box.createHorizontalGlue());
